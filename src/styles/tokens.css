@@ -1,0 +1,17 @@
+:root {
+  --page: #f8f7f4;
+  --surface: #ffffff;
+  --ink: #23262b;
+  --muted: #5d636d;
+  --line: #e4e1da;
+  --navy: #1f3a5f;
+  --navy-soft: #eef2f7;
+  --green: #2f6144;
+  --amber: #805610;
+  --red: #8c3a32;
+
+  --serif: 'Source Serif 4 Variable', Georgia, serif;
+  --sans: 'Source Sans 3 Variable', system-ui, sans-serif;
+
+  --radius: 8px;
+}
