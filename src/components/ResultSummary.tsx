@@ -35,7 +35,7 @@ export function ResultSummary({ response, hidden }: Props) {
       ))}
       {hidden > 0 && response.kind === 'results' && (
         <p className="summary__note">
-          {hidden} more {hidden === 1 ? 'match is' : 'matches are'} hidden by your filters
+          {hidden} more {hidden === 1 ? 'match is' : 'matches are'} excluded by your current filters
         </p>
       )}
       {response.truncated && (
